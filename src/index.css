@@ -83,3 +83,51 @@
   .hero-meta{position:relative;inset:auto;display:flex;gap:8px;margin-top:auto;padding-top:10px;font-size:5px}
   .hero-meta span:nth-child(2){display:flex}
 }
+
+/* Raise the smallest portfolio copy to comfortable reading sizes. */
+.hero-corner{font-size:10px}
+.hero-corner span{font-size:9px}
+.hero-meta{font-size:10px}
+.eyebrow{font-size:10px}
+.experience-label,.detail-label{font-size:10px}
+.experience-role p{font-size:12px}
+.experience-detail h4{font-size:18px}
+.experience-detail li{font-size:15px;line-height:1.65}
+.tech-tag{font-size:10px}
+.project-meta{font-size:9px}
+.project-info>p,.project-featured .project-info>p{font-size:13px;line-height:1.55;-webkit-line-clamp:3;min-height:60px}
+.project-info .tech-tag{font-size:9px}
+.project-links a{font-size:10px}
+.visual-caption{font-size:9px}
+.toolkit-intro>p{font-size:13px}
+.toolkit-foot{font-size:9px}
+.skill-group-label{font-size:11px}
+.skill-group-label>span{font-size:9px}
+.skill-group .tech-tag{font-size:9px}
+.journey-item-top{font-size:10px}
+.journey-item h4{font-size:15px}
+.journey-item p{font-size:13px}
+.cert-copy strong{font-size:12px}
+.cert-copy small{font-size:10px}
+.contact-heading>p{font-size:14px}
+.contact-inner .eyebrow{font-size:10px}
+.system-node b{font-size:9px}
+.system-node small{font-size:8px}
+.system-caption{font-size:8px}
+
+@media(max-width:680px){
+  .hero-corner{font-size:9px}
+  .hero-corner span{font-size:8px}
+  .hero-meta{font-size:9px}
+  .experience-detail li{font-size:14px;line-height:1.55}
+  .project-meta{font-size:8px}
+  .project-info>p,.project-featured .project-info>p{font-size:12px;line-height:1.5;min-height:54px}
+  .project-links a{font-size:9px}
+  .toolkit-intro>p{font-size:12px}
+  .journey-item p{font-size:12px}
+  .cert-copy strong{font-size:11px}
+  .cert-copy small{font-size:9px}
+  .system-node b{font-size:8px}
+  .system-node small{font-size:7px}
+  .system-caption{font-size:7px}
+}
