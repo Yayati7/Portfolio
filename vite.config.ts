@@ -8,6 +8,15 @@ export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
     port: 8080,
+    proxy: {
+      // LeetCode sends no CORS headers, so the browser goes through the dev server.
+      "/api/leetcode": {
+        target: "https://leetcode.com",
+        changeOrigin: true,
+        rewrite: () => "/graphql",
+        headers: { origin: "https://leetcode.com", referer: "https://leetcode.com" },
+      },
+    },
   },
   plugins: [
     react(),
